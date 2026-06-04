@@ -1,0 +1,40 @@
+{
+  "name": "קופה ממוחשבת עצמאית",
+  "short_name": "קופה",
+  "description": "מערכת קופה אופליין עם ניהול מלאי, מכירות, חובות וקבלות",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f8fafc",
+  "theme_color": "#0284c7",
+  "lang": "he",
+  "dir": "rtl",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ],
+  "shortcuts": [
+    {
+      "name": "עמדת מכירה",
+      "short_name": "מכירה",
+      "description": "פתח ישירות את עמדת המכירה",
+      "url": "/?tab=checkout",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "ניהול",
+      "short_name": "ניהול",
+      "description": "פתח את עמדת המנהל",
+      "url": "/?tab=settings",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "מצב קופה",
+      "short_name": "קופה",
+      "description": "צפה במצב הקופה",
+      "url": "/?tab=register",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
